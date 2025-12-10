@@ -313,10 +313,3 @@ New Business:
 
 * Record video for final presentation  
 * Sprint retrospective
-
-**SPRINT 2 RETROSPECTIVE**
-
-| What Went Well: | What Went Poorly: | New Ideas: | Moving Forward: |
-| :---- | :---- | :---- | :---- |
-| Automata DONE Grammars DONE Regex DONE Tutorials DONE Site looks very complete and polished File import/export DONE | Had to adjust scope, no turing machine A few times there were merge conflicts, minor bugs, weren’t pulling from most recent branches | More dynamic website Animations/make things fun More images/videos | Implement more of JFlap’s features\! Wrap up front-end |
-
