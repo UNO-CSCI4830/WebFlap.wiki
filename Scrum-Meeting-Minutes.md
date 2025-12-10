@@ -271,3 +271,52 @@ New Business:
 Additional Notes:
 
 * 
+
+# MEETING 12/8/2025
+
+Date and Time: 12/8/2025 5:00 PM
+
+In Attendance: EVERYBODY
+
+Location: Green Study Room Scott Hall
+
+Old Business: 
+
+* How are tasks going?
+
+New Business:
+
+* GET STUFF DONE, all issues done  
+* Work on assignment  
+* Bugs:  
+  * Infinite grammar checker  
+  * 
+
+Additional Notes:
+
+* 
+
+
+# MEETING 12/10/2025
+
+Date and Time: 12/10/2025 5:30 PM
+
+In Attendance: EVERYBODY
+
+Location: Design Studio Scott Hall
+
+Old Business: 
+
+* How are tasks going?
+
+New Business:
+
+* Record video for final presentation  
+* Sprint retrospective
+
+**SPRINT 2 RETROSPECTIVE**
+
+| What Went Well: | What Went Poorly: | New Ideas: | Moving Forward: |
+| :---- | :---- | :---- | :---- |
+| Automata DONE Grammars DONE Regex DONE Tutorials DONE Site looks very complete and polished File import/export DONE | Had to adjust scope, no turing machine A few times there were merge conflicts, minor bugs, weren’t pulling from most recent branches | More dynamic website Animations/make things fun More images/videos | Implement more of JFlap’s features\! Wrap up front-end |
+
