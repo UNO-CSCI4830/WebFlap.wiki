@@ -3,3 +3,5 @@ There are many things that we did not get to that, if more time was given, could
 * Turing machines
 * Mealy Machine
 * Moore Machine
+
+We completed our main objectives, with cross-compatibility between JFlap and WebFlap. This project could be expanded upon in many different ways.
