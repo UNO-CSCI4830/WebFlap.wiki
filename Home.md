@@ -1,5 +1,7 @@
 Welcome to the WebFlap wiki!
 
+Try the application here: https://uno-csci4830.github.io/WebFlap/#/
+
 Inspired by the software JFlap, WebFlap is a modern, browser-based platform for exploring formal languages. Its capabilities allow for creating DFAs, NFAs, grammars, and regular expressions directly in a browser--no setup and no installation required.
 
 Here you will find:
